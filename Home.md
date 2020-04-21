@@ -11,7 +11,7 @@
 
 Il existe 2 façons d'ajouter des coureurs :
 
-- Ajouter manuellement un coureur
+- [Ajouter / Modifier un coureur (manuellement)](https://github.com/rrigaud/chris/wiki/Ajouter-(ou-modifier)-un-coureur)
 
 - Importer une liste de coureurs à l'aide d'un fichier CSV
 
