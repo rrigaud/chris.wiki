@@ -13,7 +13,7 @@ Il existe 2 façons d'ajouter des coureurs :
 
 - [Ajouter / Modifier un coureur (manuellement)](https://github.com/rrigaud/chris/wiki/Ajouter-(ou-modifier)-un-coureur)
 
-- Importer une liste de coureurs à l'aide d'un fichier CSV
+- [Importer une liste de coureurs (fichier CSV)](https://github.com/rrigaud/chris/wiki/Importer-des-coureurs)
 
 ## 2. Gestion des coureurs
 
@@ -21,41 +21,19 @@ En filtrant les coureurs, puis en les sélectionnant, il est possible de :
 
 - Les supprimer
 - Leur attribuer de nouvelles données (Genre, Groupe, Sous-groupe,...)
-- Leur distribuer des dossards
-- Leur imprimer un dossard à chacun (export PDF)
-- Leur exporter un dossard à chacun (export CSV) pour utilisation dans un logiciel tiers
+- [Leur distribuer des dossards](https://github.com/rrigaud/chris/wiki/Distribuer-des-dossards)
+- [Leur imprimer des dossards (export PDF)](https://github.com/rrigaud/chris/wiki/Imprimer-des-dossards)
+- Leur exporter des dossards (export CSV) pour utilisation dans une application tierce
 
 ## 3. Gestion des courses
 
-Les courses sont très faciles à créer, modifier et supprimer : 
+- [Ajouter une course](https://github.com/rrigaud/chris/wiki/Ajouter-une-course)
 
-- Ajouter une course
+## 4. Saisie des arrivées des coureurs
 
-## 4. Saisir les arrivées des coureurs
-
-Pour saisir l'arrivée d'un coureur, il faut tout d'abord sélectionner : 
-
-- La course
-- Le tableau de résultats : Arrivées / Abandons / Absents
-
-Puis, il suffit de : 
-
-- Saisir un numéro de dossard
+- [Saisir un résultat (numéro de dossard)](https://github.com/rrigaud/chris/wiki/Saisir-un-resultat)
 
 ## 5. Exploitation des résultats / classements
 
-Les résultats sont disponibles soit : 
-- Toutes courses confondues (on cumule les résultats de chaque course)
-- Course par course
-
-Les résultats font apparaître : 
-
-- Le classement individuel
-- Le classement par sous-groupe (exemple : une classe)
-- Le classement par groupe (exemple : un collège)
-
-Il est possible de les exporter de 2 manières : 
-
-- Un PDF à diffuser / imprimer
-- Un CSV à retravailler sur un logiciel tiers
+- [Exploiter (afficher, comprendre, imprimer, exporter) les résultats et les classements](https://github.com/rrigaud/chris/wiki/Exploiter-les-resultats)
 
